@@ -982,15 +982,42 @@ def select_curated_jobs(all_jobs: list[dict], history: list[dict]) -> dict[str, 
 
 
 # ---------------------------------------------------------------------------
-# Optional Local Qwen Description Polish (safe fallback if offline)
+# Optional Local LLM Description Polish (safe fallback if offline)
 # ---------------------------------------------------------------------------
-QWEN_API_URL = (os.environ.get("ANTHROPIC_BASE_URL") or "http://127.0.0.1:8089").rstrip("/") + "/v1/messages"
-QWEN_MODEL = os.environ.get("ANTHROPIC_MODEL") or "qwen4-35b-a3b"
+# Endpoint URL and model name are NEVER hardcoded - read from Windows env vars:
+#   ANTHROPIC_BASE_URL / ANTHROPIC_MODEL   (preferred: local Qwen proxy)
+#   LOCAL_LLM_BASE_URL / LOCAL_LLM_MODEL   (LAN LLM fallback)
 QWEN_API_KEY = os.environ.get("LOCAL_LLM_API_KEY") or os.environ.get("ANTHROPIC_API_KEY") or ""
 
 
+def resolve_local_llm():
+    """Resolve (messages_url, model) purely from env vars. (None, None) if unset."""
+    base = (os.environ.get("ANTHROPIC_BASE_URL") or "").strip().rstrip("/")
+    model = (os.environ.get("ANTHROPIC_MODEL") or "").strip()
+    if not base or not model:
+        lan_base = (os.environ.get("LOCAL_LLM_BASE_URL") or "").strip().rstrip("/")
+        if lan_base:
+            if lan_base.endswith("/chat/completions"):
+                lan_base = lan_base[: -len("/chat/completions")]
+            base = base or lan_base
+        model = model or (os.environ.get("LOCAL_LLM_MODEL") or "").strip()
+    if not base or not model:
+        return None, None
+    if base.endswith("/messages"):
+        url = base
+    elif base.endswith("/v1"):
+        url = base + "/messages"
+    else:
+        url = base + "/v1/messages"
+    return url, model
+
+
 def polish_descriptions_with_qwen(categories: dict[str, list[dict]]) -> None:
-    """Best-effort polish of brief job descriptions using local Qwen (never blocks or invents facts)."""
+    """Best-effort polish of brief job descriptions using the local LLM (never blocks or invents facts)."""
+    api_url, model = resolve_local_llm()
+    if not api_url:
+        print("  Local LLM polish skipped (set ANTHROPIC_BASE_URL/ANTHROPIC_MODEL env vars)")
+        return
     flat = [j for items in categories.values() for j in items]
     if not flat:
         return
@@ -1011,7 +1038,7 @@ def polish_descriptions_with_qwen(categories: dict[str, list[dict]]) -> None:
         + "\n".join(lines)
     )
     payload = json.dumps({
-        "model": QWEN_MODEL,
+        "model": model,
         "max_tokens": 3000,
         "messages": [{"role": "user", "content": prompt}],
     })
@@ -1020,7 +1047,7 @@ def polish_descriptions_with_qwen(categories: dict[str, list[dict]]) -> None:
         headers += ["-H", f"x-api-key: {QWEN_API_KEY}"]
     try:
         r = subprocess.run(
-            ["curl", "-s", "--max-time", "90", QWEN_API_URL] + headers + ["-d", payload],
+            ["curl", "-s", "--max-time", "90", api_url] + headers + ["-d", payload],
             capture_output=True, timeout=100,
         )
         if r.returncode != 0 or not r.stdout:

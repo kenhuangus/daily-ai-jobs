@@ -8,9 +8,9 @@ $action = New-ScheduledTaskAction `
 
 $trigger = New-ScheduledTaskTrigger `
     -Daily `
-    -At 6:15am
-# Floating local wall-clock time (no offset suffix) so it stays 6:15 AM ET across EST/EDT
-$trigger.StartBoundary = (Get-Date -Hour 6 -Minute 15 -Second 0).AddDays(1).ToString('yyyy-MM-ddTHH:mm:ss')
+    -At 5:00am
+# Floating local wall-clock time (no offset suffix) so it stays 5:00 AM ET across EST/EDT
+$trigger.StartBoundary = (Get-Date -Hour 5 -Minute 0 -Second 0).AddDays(1).ToString('yyyy-MM-ddTHH:mm:ss')
 
 $settings = New-ScheduledTaskSettingsSet `
     -WakeToRun `
@@ -24,7 +24,7 @@ Register-ScheduledTask `
     -Action $action `
     -Trigger $trigger `
     -Settings $settings `
-    -Description 'Daily Agentic AI Jobs Board - runs every day at 6:15 AM ET and publishes to GitHub Pages' `
+    -Description 'Daily Agentic AI Jobs Board - runs every day at 5:00 AM ET (before 6:00 AM ET AI News) and publishes to GitHub Pages' `
     -Force | Out-Null
 
 $t = Get-ScheduledTask -TaskName $taskName

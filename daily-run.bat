@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableDelayedExpansion
 REM Daily Agentic AI Jobs - Scheduled Task Script
-REM Runs daily at 6:15 AM ET via Windows Task Scheduler (DailyAIJobsBriefing).
+REM Runs daily at 5:00 AM ET via Windows Task Scheduler (DailyAIJobsBriefing), before 6:00 AM AI News.
 REM Fetches live ATS job postings, enforces 300-day deduplication, publishes to GitHub Pages.
 REM No interactive prompts - safe for Windows Task Scheduler.
 

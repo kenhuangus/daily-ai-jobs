@@ -982,46 +982,74 @@ def select_curated_jobs(all_jobs: list[dict], history: list[dict]) -> dict[str, 
 
 
 # ---------------------------------------------------------------------------
-# Optional Local LLM Description Polish (safe fallback if offline)
+# Optional Env-Driven LLM Description Polish: local Qwen preferred, Spark fallback
 # ---------------------------------------------------------------------------
-# Endpoint URL and model name are NEVER hardcoded - read from Windows env vars:
-#   ANTHROPIC_BASE_URL / ANTHROPIC_MODEL   (preferred: local Qwen proxy)
-#   LOCAL_LLM_BASE_URL / LOCAL_LLM_MODEL   (LAN LLM fallback)
-QWEN_API_KEY = os.environ.get("LOCAL_LLM_API_KEY") or os.environ.get("ANTHROPIC_API_KEY") or ""
+# Endpoint URLs and model names are NEVER hardcoded — resolved at runtime from
+# Windows User env vars (process env -> HKCU\Environment):
+#   Primary : ANTHROPIC_BASE_URL / ANTHROPIC_MODEL (or LOCAL_LLM_BASE_URL / LOCAL_LLM_MODEL)
+#   Fallback: DGX_LLM_URL / DGX_LLM_MODEL (OpenAI-compatible chat/completions)
+def _read_env(name: str) -> str:
+    val = (os.environ.get(name) or "").strip()
+    if val:
+        return val
+    if sys.platform == "win32":
+        try:
+            import winreg
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as key:
+                v, _ = winreg.QueryValueEx(key, name)
+                return str(v).strip()
+        except Exception:
+            pass
+    return ""
+
+
+def _llm_candidates() -> list[tuple[str, str, str, str]]:
+    """Return ordered list of (protocol, url, model, api_key): local Qwen first, Spark fallback."""
+    api_key = _read_env("LOCAL_LLM_API_KEY") or _read_env("ANTHROPIC_API_KEY") or ""
+    cands: list[tuple[str, str, str, str]] = []
+
+    base = _read_env("ANTHROPIC_BASE_URL").rstrip("/")
+    model = _read_env("ANTHROPIC_MODEL")
+    if not base or not model:
+        lan_base = _read_env("LOCAL_LLM_BASE_URL").rstrip("/")
+        if lan_base.endswith("/chat/completions"):
+            lan_base = lan_base[: -len("/chat/completions")]
+        base = base or lan_base
+        model = model or _read_env("LOCAL_LLM_MODEL")
+    if base and model:
+        if base.endswith("/messages"):
+            msg_url = base
+        elif base.endswith("/v1"):
+            msg_url = base + "/messages"
+        else:
+            msg_url = base + "/v1/messages"
+        cands.append(("anthropic", msg_url, model, api_key))
+
+    dgx_url = _read_env("DGX_LLM_URL").rstrip("/")
+    dgx_model = _read_env("DGX_LLM_MODEL")
+    if dgx_url and dgx_model:
+        chat_url = dgx_url if dgx_url.endswith("/chat/completions") else (
+            dgx_url + "/chat/completions" if dgx_url.endswith("/v1") else dgx_url + "/v1/chat/completions"
+        )
+        cands.append(("openai", chat_url, dgx_model, _read_env("DGX_API_KEY") or api_key))
+    return cands
 
 
 def resolve_local_llm():
-    """Resolve (messages_url, model) purely from env vars. (None, None) if unset."""
-    base = (os.environ.get("ANTHROPIC_BASE_URL") or "").strip().rstrip("/")
-    model = (os.environ.get("ANTHROPIC_MODEL") or "").strip()
-    if not base or not model:
-        lan_base = (os.environ.get("LOCAL_LLM_BASE_URL") or "").strip().rstrip("/")
-        if lan_base:
-            if lan_base.endswith("/chat/completions"):
-                lan_base = lan_base[: -len("/chat/completions")]
-            base = base or lan_base
-        model = model or (os.environ.get("LOCAL_LLM_MODEL") or "").strip()
-    if not base or not model:
-        return None, None
-    if base.endswith("/messages"):
-        url = base
-    elif base.endswith("/v1"):
-        url = base + "/messages"
-    else:
-        url = base + "/v1/messages"
-    return url, model
+    """Return primary (url, model) purely from env vars, or (None, None) if unset."""
+    cands = _llm_candidates()
+    return (cands[0][1], cands[0][2]) if cands else (None, None)
 
 
 def polish_descriptions_with_qwen(categories: dict[str, list[dict]]) -> None:
-    """Best-effort polish of brief job descriptions using the local LLM (never blocks or invents facts)."""
-    api_url, model = resolve_local_llm()
-    if not api_url:
-        print("  Local LLM polish skipped (set ANTHROPIC_BASE_URL/ANTHROPIC_MODEL env vars)")
+    """Best-effort polish of brief job descriptions (local Qwen preferred, DGX Spark fallback)."""
+    cands = _llm_candidates()
+    if not cands:
+        print("  Local LLM polish skipped (set ANTHROPIC_BASE_URL/ANTHROPIC_MODEL or DGX_LLM_URL/DGX_LLM_MODEL)")
         return
     flat = [j for items in categories.values() for j in items]
     if not flat:
         return
-    # Only ask Qwen to polish items whose extracted snippet looks choppy (starts lowercase or ends with '...')
     need = [(idx, j) for idx, j in enumerate(flat) if j["brief_description"].endswith("...") or len(j["brief_description"]) < 90]
     if not need:
         return
@@ -1037,36 +1065,49 @@ def polish_descriptions_with_qwen(categories: dict[str, list[dict]]) -> None:
         "Return ONLY a JSON object mapping string index to description string, e.g. {\"0\": \"...\"}.\n\n"
         + "\n".join(lines)
     )
-    payload = json.dumps({
-        "model": model,
-        "max_tokens": 3000,
-        "messages": [{"role": "user", "content": prompt}],
-    })
-    headers = ["-H", "Content-Type: application/json", "-H", "anthropic-version: 2023-06-01"]
-    if QWEN_API_KEY:
-        headers += ["-H", f"x-api-key: {QWEN_API_KEY}"]
-    try:
-        r = subprocess.run(
-            ["curl", "-s", "--max-time", "90", api_url] + headers + ["-d", payload],
-            capture_output=True, timeout=100,
-        )
-        if r.returncode != 0 or not r.stdout:
+    for proto, api_url, model, api_key in cands:
+        payload = json.dumps({
+            "model": model,
+            "max_tokens": 3000,
+            "messages": [{"role": "user", "content": prompt}],
+        })
+        if proto == "anthropic":
+            headers = ["-H", "Content-Type: application/json", "-H", "anthropic-version: 2023-06-01"]
+            if api_key:
+                headers += ["-H", f"x-api-key: {api_key}"]
+        else:
+            headers = ["-H", "Content-Type: application/json"]
+            if api_key:
+                headers += ["-H", f"Authorization: Bearer {api_key}"]
+        try:
+            r = subprocess.run(
+                ["curl", "-s", "--connect-timeout", "5", "--max-time", "90", api_url] + headers + ["-d", payload],
+                capture_output=True, timeout=100,
+            )
+            if r.returncode != 0 or not r.stdout:
+                continue
+            resp = json.loads(r.stdout.decode("utf-8", errors="ignore"))
+            if proto == "anthropic":
+                text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text").strip()
+            else:
+                choices = resp.get("choices") or []
+                text = ((choices[0].get("message") or {}).get("content", "") if choices else "").strip()
+                text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
+            m = re.search(r"\{.*\}", text, re.S)
+            if not m:
+                continue
+            mapping = json.loads(m.group(0))
+            polished = 0
+            for idx, j in batch:
+                val = mapping.get(str(idx))
+                if isinstance(val, str) and 60 <= len(val.strip()) <= 280:
+                    j["brief_description"] = re.sub(r"\s+", " ", val.strip())
+                    polished += 1
+            print(f"LLM ({model}) polished {polished}/{len(batch)} job card descriptions")
             return
-        resp = json.loads(r.stdout.decode("utf-8", errors="ignore"))
-        text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text").strip()
-        m = re.search(r"\{.*\}", text, re.S)
-        if not m:
-            return
-        mapping = json.loads(m.group(0))
-        polished = 0
-        for idx, j in batch:
-            val = mapping.get(str(idx))
-            if isinstance(val, str) and 60 <= len(val.strip()) <= 280:
-                j["brief_description"] = re.sub(r"\s+", " ", val.strip())
-                polished += 1
-        print(f"Qwen polished {polished}/{len(batch)} job card descriptions")
-    except Exception as exc:
-        print(f"  Qwen polish skipped ({exc}); using deterministic extracts")
+        except Exception as exc:
+            print(f"  LLM polish attempt failed on {model} ({exc}); trying fallback if any")
+    print("  LLM polish skipped (all endpoints unavailable); using deterministic extracts")
 
 
 # ---------------------------------------------------------------------------

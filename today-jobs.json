@@ -1,326 +1,326 @@
 [
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Agentic AI Engineering",
-    "company": "Cloudflare",
-    "title": "Software Engineer, Agentic Commerce",
-    "location": "In-Office",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256",
-    "description": "We build the infrastructure that makes the web Payable , powering the future of machine-to-machine commerce. Here at Cloudflare, agentic commerce is a core part of our vision for the Agentic Internet ."
+    "company": "Databricks",
+    "title": "Sr. Staff Software Engineer, Agentic Applications",
+    "location": "Mountain View, California",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
+    "description": "Hands-on technical lead for Databricks' quote-to-cash stack, building bespoke first-party, agents-first applications on the Data Intelligence Platform and owning the technical architecture end to end."
   },
   {
-    "date": "2026-12-22",
-    "category": "Agentic AI Engineering",
-    "company": "Stripe",
-    "title": "Software Engineer, Data Orchestration",
-    "location": "N/A",
-    "url": "https://stripe.com/jobs/search?gh_jid=7230670",
-    "description": "The Big Data Infrastructure operates the critical infrastructure that powers the batch data processing at Stripe."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Agentic AI Engineering",
-    "company": "Vercel",
-    "title": "Product Manager, Agentic Observability",
-    "location": "Hybrid - New York City",
-    "url": "https://job-boards.greenhouse.io/vercel/jobs/6147956004",
-    "description": "As a Product Manager, Observability, you’ll own the strategy and roadmap for Vercel’s observability products, including Runtime Logs, OpenTelemetry tracing, and Drains."
-  },
-  {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Agentic AI Engineering",
     "company": "Glean",
-    "title": "Software Engineer, Agentic Runtime",
-    "location": "Mountain View, CA",
-    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4742953005",
-    "description": "The Agentic Runtime team builds the low‑latency, reliable, and secure foundation that powers Glean’s AI agents and assistant experiences at scale."
+    "title": "Principal Product Marketing Manager, Glean Agents",
+    "location": "Mountain View, CA; San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4731850005",
+    "description": "Principal product marketing for Glean Agents, positioning scalable AI agents, intelligent search, and the AI Assistant across Glean's Work AI platform of 100+ enterprise connectors, flexible LLM choice, and APIs."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Agentic AI Engineering",
-    "company": "Cohere",
-    "title": "Engineering Manager, Agentic Platform",
-    "location": "Toronto (Remote)",
-    "url": "https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6",
-    "description": "Engineering manager for Cohere's agentic platform, leading a team that builds on the security-first enterprise AI company's foundation models and end-to-end products used by enterprise customers."
+    "company": "Amazon / AWS",
+    "title": "Sr. Software Development Engineer, Alexa Personal Agents",
+    "location": "US, CA, Irvine",
+    "url": "https://www.amazon.jobs/en/jobs/10633881/sr-software-development-engineer-alexa-personal-agents",
+    "description": "Hands-on Senior Software Development Engineer building the systems behind Alexa's next generation of AI-powered experiences, leading design, architecture, reliability, and scaling of new and existing systems."
   },
   {
-    "date": "2026-12-22",
-    "category": "Cybersecurity & AI Security",
-    "company": "Snorkel AI",
-    "title": "Staff Product Manager - Infrastructure, Data & Security",
-    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6001496004?gh_jid=6001496004",
-    "description": "We are looking for a Technical Product Manager to own the roadmap and execution across Snorkel AI's Infrastructure organization, spanning three engineering pods: Core Services, Developer Experience, and Security."
+    "date": "2026-12-23",
+    "category": "Agentic AI Engineering",
+    "company": "Together AI",
+    "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5324038007",
+    "description": "Every GPU Together runs has to be provisioned, validated, kept healthy, and put to work on the right workload."
   },
   {
-    "date": "2026-12-22",
-    "category": "Cybersecurity & AI Security",
-    "company": "Datadog",
-    "title": "Enterprise Security Sales Specialist",
-    "location": "New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/7129425/?gh_jid=7129425",
-    "description": "As a Security Sales Specialist, you'll partner with Enterprise Account Executives to drive adoption of Datadog’s Security platform across key accounts."
+    "date": "2026-12-23",
+    "category": "Agentic AI Engineering",
+    "company": "OpenAI",
+    "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+    "location": "San Francisco (Remote)",
+    "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+    "description": "OpenAI’s Infra Optimize team works with customers to turn research breakthroughs into production systems."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Cybersecurity & AI Security",
     "company": "Okta",
-    "title": "Staff Product Manager - Okta Identity Governance",
-    "location": "Bellevue, WA, United States",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248427",
+    "title": "Staff Software Engineer, Security Engineering",
+    "location": "Bengaluru",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874",
     "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Cybersecurity & AI Security",
-    "company": "Rubrik",
-    "title": "Sales Specialist Identity, Japan",
-    "location": "Tokyo, Japan",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8385240?gh_jid=8385240",
-    "description": "Account Executive for Rubrik's Identity Resilience product in Japan, taking category-defining recovery for compromised Active Directory and Entra ID to regulated government, financial services and healthcare customers."
+    "company": "Harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "location": "Chicago (Remote)",
+    "url": "https://jobs.ashbyhq.com/harvey/518ab7a6-2173-4933-8e2c-9d8e0e5432cc",
+    "description": "Senior cybersecurity counsel at Harvey, the frontier agentic AI platform serving legal and professional services, securing an enterprise platform that handles critical knowledge work at scale."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Cybersecurity & AI Security",
-    "company": "OpenAI",
-    "title": "Data Scientist, Identity",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
-    "description": "OpenAI’s Financial Engineering and Identity data science team owns how revenue flows through our products and builds the systems that enable people and organizations to access OpenAI products safely, seamlessly, and at global scale."
+    "company": "Anthropic",
+    "title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
+    "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
+    "description": "Review content and execute enforcement actions across Anthropic's products and services, detecting and mitigating attempts to misuse its AI systems for malicious cyber operations."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "category": "Cybersecurity & AI Security",
+    "company": "Scale AI",
+    "title": "Staff Security Engineer, Product Security",
+    "location": "New York, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4643029005",
+    "description": "We are seeking a highly technical Security Engineer to join our Product Security team. This role is integral to ensuring the security and integrity of our products and services."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Cybersecurity & AI Security",
+    "company": "Baseten",
+    "title": "Security Engineer, Detection and Response",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f",
+    "description": "Detection and Response at Baseten is an engineering team. It is responsible for a complete cycle of logging, detection, alerting and remediation work. AI agents do much of the first-pass triage and investigation."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Forward Deployed Engineering (FDE)",
+    "company": "Databricks",
+    "title": "Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)",
+    "location": "United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002",
+    "description": "Lead advanced technical strategy for financial services customers, designing secure, compliant, real-time data systems powering fraud detection, risk analytics, trade surveillance, and regulatory reporting."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Forward Deployed Engineering (FDE)",
+    "company": "Scale AI",
+    "title": "Staff Solutions Architect, Enterprise",
+    "location": "New York, NY; San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4689909005",
+    "description": "Own strategic enterprise accounts as senior technical relationship owner, lead execution on the hardest production AI deployments, and build reference architectures and evaluation methodologies other SAs adopt."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Forward Deployed Engineering (FDE)",
+    "company": "Anthropic",
+    "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+    "description": "As Commercial Counsel, Forward Deployed Engineering (FDE) at Anthropic, you'll lead legal strategy for the professional services work our engineers do with our customers to enable their use of Anthropic’s services."
+  },
+  {
+    "date": "2026-12-23",
     "category": "Forward Deployed Engineering (FDE)",
     "company": "Tailscale",
-    "title": "FDE",
-    "location": "Remote (United Kingdom)",
-    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754872005",
-    "description": "As FDE at Tailscale, you’ll be the bridge between our technical capabilities and the needs of our most strategic customers."
+    "title": "Senior FDE, Digital & AI Sovereignty",
+    "location": "Remote (Canada); Remote (United Kingdom); Remote (United States)",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4763147005",
+    "description": "Senior Forward Deployed Engineer focused on digital and AI sovereignty, deploying Tailscale software that securely interconnects people and devices so teams can protect networks and share internal tools."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Forward Deployed Engineering (FDE)",
-    "company": "Cloudflare",
-    "title": "Principal Forward Deployed Engineer",
-    "location": "Distributed; Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821",
-    "description": "As an FDE, you'll work as a hands-on, consultative build partner to a portfolio of Cloudflare's most strategic customers — companies building complex, ambitious applications on our developer platform."
+    "company": "Agility Robotics",
+    "title": "Senior Solutions Engineer",
+    "location": "Hybrid- Salem, OR",
+    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6225942004",
+    "description": "As a Senior Solutions Engineer, you’ll be a technical leader in deploying and scaling our robotic systems across varied customer environments."
   },
   {
-    "date": "2026-12-22",
-    "category": "Forward Deployed Engineering (FDE)",
-    "company": "Databricks",
-    "title": "Sr. Solutions Architect - Manufacturing and Energy",
-    "location": "Munich, Germany",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720999002",
-    "description": "As a Sr. Solutions Architect for Manufacturing and Energy, you are an expert generalist and technical leader driving transformation across complex enterprise accounts."
+    "date": "2026-12-23",
+    "category": "Foundation & Frontier Models",
+    "company": "Anduril",
+    "title": "Technical Operations Engineer - Barracuda",
+    "location": "Costa Mesa, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298680007?gh_jid=5298680007",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology."
   },
   {
-    "date": "2026-12-22",
-    "category": "Forward Deployed Engineering (FDE)",
-    "company": "Amazon / AWS",
-    "title": "Robotics Deployment Engineer, Amazon Robotics- International",
-    "location": "JP, 13, Tokyo",
-    "url": "https://www.amazon.jobs/en/jobs/10634950/robotics-deployment-engineer-amazon-robotics-international",
-    "description": "Deployment execution engineer delivering large-scale, highly complex logistics process automation and storage initiatives for Amazon Robotics' international expansion, working in English and Japanese."
+    "date": "2026-12-23",
+    "category": "Foundation & Frontier Models",
+    "company": "Recursion",
+    "title": "Principal AI Researcher",
+    "location": "Remote Opportunity - United States",
+    "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8334716",
+    "description": "Your work will change lives. Including your own. Human biology stems from four billion years of evolution, which creates a proliferation of complexity and heterogeneity."
   },
   {
-    "date": "2026-12-22",
-    "category": "Forward Deployed Engineering (FDE)",
-    "company": "Harvey",
-    "title": "Senior Solutions Architect, EMEA",
-    "location": "London (Remote)",
-    "url": "https://jobs.ashbyhq.com/harvey/973725f3-860e-4a9f-96d2-67a82a5d136d",
-    "description": "Senior Solutions Architect for EMEA, applying Harvey's frontier agentic AI and enterprise-grade platform to critical knowledge work in legal and professional services during a fast-scaling growth phase."
+    "date": "2026-12-23",
+    "category": "Foundation & Frontier Models",
+    "company": "Modal",
+    "title": "Growth Marketing, Inference",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1",
+    "description": "Growth marketing for Modal's inference business, promoting the AI infrastructure layer behind instant GPU access and sub-second serving, relied on by Ramp, Cognition, DoorDash, and Suno."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "category": "Foundation & Frontier Models",
+    "company": "OpenAI",
+    "title": "Machine Learning Engineer, Growth",
+    "location": "San Francisco (Remote)",
+    "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+    "description": "The Growth team drives user and revenue growth across ChatGPT’s consumer and business segments and other OpenAI products worldwide."
+  },
+  {
+    "date": "2026-12-23",
     "category": "Foundation & Frontier Models",
     "company": "Datadog",
-    "title": "AI Research Scientist - Datadog AI Research",
+    "title": "Staff Research Scientist - Post-Training for Observability Native Models",
     "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-    "url": "https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669",
-    "description": "Research scientist at Datadog AI Research, partnering with Research Engineers on fundamental research problems and translating research advances into customer benefits for cloud observability and security."
+    "url": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934",
+    "description": "Drive post-training research for multimodal decision models and hybrid decision/generative systems to address ambitious research challenges in observability and security."
   },
   {
-    "date": "2026-12-22",
-    "category": "Foundation & Frontier Models",
-    "company": "LangChain",
-    "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
-    "location": "New York, NY",
-    "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
-    "description": "The LangSmith team owns and builds LangChain's core platform for observability, evaluation, and production reliability of AI systems."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Foundation & Frontier Models",
-    "company": "Agility Robotics",
-    "title": "AI Research Engineer III",
-    "location": "Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)",
-    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6248674004",
-    "description": "The AI innovation team at Agility works on building and deploying next-generation robot foundation models and end-to-end policies on humanoid robots."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Foundation & Frontier Models",
-    "company": "Mercor",
-    "title": "Member of Technical Staff, Enterprise Evals Platform",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229",
-    "description": "Enterprise agents are complex systems, and they only pay off when their work is reliable and economically viable."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Foundation & Frontier Models",
-    "company": "1X Technologies",
-    "title": "Senior Mechanical Research Engineer",
-    "location": "San Carlos, CA",
-    "url": "https://jobs.ashbyhq.com/1x/84fd59f8-1de0-479f-a65c-58ddd5ee21da",
-    "description": "1X Labs exists to provide the science and technology that enables human-level, general-purpose humanoids. We identify the gap between what today's humanoids can do and what human-level capability actually requires."
-  },
-  {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Physical AI & Robotics",
-    "company": "Anduril",
-    "title": "Senior Robotics Software Engineer, Payloads",
-    "location": "Costa Mesa, California, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334658007?gh_jid=5334658007",
-    "description": "The Maneuver Dominance team at Anduril develops operationally relevant, multi-asset autonomy. We are focused on making large groups of autonomous systems work effectively together."
+    "company": "Apptronik",
+    "title": "Senior Robot Platform Software Engineer",
+    "location": "Austin, TX",
+    "url": "https://boards.greenhouse.io/apptronik/jobs/6304956004?gh_jid=6304956004",
+    "description": "Apptronik is a human-centered robotics company developing AI-powered robots to support humanity in every facet of life."
   },
   {
-    "date": "2026-12-22",
-    "category": "Physical AI & Robotics",
-    "company": "Figure AI",
-    "title": "Mechanical Engineer, Robot Ecosystem",
-    "location": "San Jose, CA",
-    "url": "https://job-boards.greenhouse.io/figureai/jobs/4596418006",
-    "description": "Design parts and subassemblies in 3D CAD that satisfy load conditions, industrial design form factor, and durability requirements. Build prototypes to test assembly, range of motion, and wire routing."
-  },
-  {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Physical AI & Robotics",
     "company": "Amazon / AWS",
-    "title": "Senior Data Engineer Robotics Data Platform, RIVR",
-    "location": "CH, Zurich",
-    "url": "https://www.amazon.jobs/en/jobs/10635271/senior-data-engineer-robotics-data-platform-rivr",
-    "description": "RIVR, part of Amazon, is a robotics company pioneering Physical AI through real-world doorstep delivery."
+    "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+    "location": "US, CA, San Francisco",
+    "url": "https://www.amazon.jobs/en/jobs/10636283/member-of-technical-staff-science-frontier-ai-robotics-far",
+    "description": "Amazon’s Frontier AI & Robotics (FAR) team is seeking a Member of Technical Staff to drive foundational research and build intelligent robotic systems from the ground up."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Physical AI & Robotics",
     "company": "Agility Robotics",
-    "title": "Staff Robotics Architect - Simulation",
+    "title": "Staff Robotics Architect - Embedded Systems",
     "location": "Hybrid- Fremont, CA",
-    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6208299004",
-    "description": "Agility Robotics is seeking a Staff Robotics Architect - Simulation to drive the early architectural decisions of our humanoid robotics platforms by creating high fidelity, flexible, simulation tools."
+    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6208306004",
+    "description": "Agility Robotics is seeking a Staff Robotics Architect - Embedded Systems to create the technical vision for our network, control, compute, and software integration hardware for our humanoid robotics platforms."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "category": "Physical AI & Robotics",
+    "company": "Figure AI",
+    "title": "Firmware Engineer",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4737891006",
+    "description": "Architect, design, implement and test firmware in C or C++ for critical components such as motor controllers, battery management systems and sensing hardware."
+  },
+  {
+    "date": "2026-12-23",
     "category": "AI Science & Healthcare",
-    "company": "Anthropic",
-    "title": "Applied AI Architect, Healthcare & Life Sciences",
-    "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
-    "description": "As an Applied AI Architect, you'll be a trusted technical advisor to some of the largest healthcare and life sciences organizations as they work out where Claude can help and how to put it to use safely."
+    "company": "Anduril",
+    "title": "Senior Scientific Software Engineer",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335024007?gh_jid=5335024007",
+    "description": "Anduril's Air & Missile Defense Radar team develops cutting-edge tracking algorithms and software systems that detect, track, and characterize airborne threats in real-time."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "AI Science & Healthcare",
     "company": "Recursion",
-    "title": "Senior Scientific Software Engineer",
-    "location": "Milton Park, England",
-    "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8502224",
-    "description": "Senior Scientific Software Engineer building the informatics, data, agentic-tooling and integration layers behind Recursion's Drug Design and Automated Chemistry platforms alongside scientists and domain experts."
+    "title": "Vice President, Clinical Development - Oncology",
+    "location": "New York, New York; Salt Lake City, Utah",
+    "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8488436",
+    "description": "Lead clinical development for oncology programs at Recursion, the TechBio company pairing automated biology and chemistry with AI and machine learning to find and advance new cancer medicines."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "AI Science & Healthcare",
-    "company": "Databricks",
-    "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
-    "location": "Chicago, Illinois; Denver, Colorado; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002",
-    "description": "Databricks is looking for an experienced commercial attorney to join our Commercial Legal team, with a primary focus on supporting our Healthcare and Life Sciences (HLS) sales teams."
+    "company": "Cloudflare",
+    "title": "Director, Strategic Industry Lead - Healthcare",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806",
+    "description": "Director and Strategic Industry Lead for healthcare, driving Cloudflare's go-to-market into healthcare customers on the global network that protects and accelerates Internet applications."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "AI Science & Healthcare",
-    "company": "Isomorphic Labs",
-    "title": "Drug Discovery Process Chemistry Lead, Cambridge, MA",
-    "location": "Cambridge, MA",
-    "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6286831004",
-    "description": "As part of the ongoing expansion of our Drug Discovery organisation, we are seeking a Discovery Process Chemist."
+    "company": "Stripe",
+    "title": "Healthcare Industry Lead, Americas",
+    "location": "San Francisco; New York City; Seattle",
+    "url": "https://stripe.com/jobs/search?gh_jid=8224607",
+    "description": "Americas healthcare industry lead on Stripe's Go-to-Market Industries team, driving adoption of Stripe's financial infrastructure—payments, revenue growth, and new business opportunities—among healthcare businesses."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Enterprise, Finance & AI Economy",
-    "company": "Anduril",
-    "title": "Senior Enterprise Applications Engineer",
-    "location": "Costa Mesa, California, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334885007?gh_jid=5334885007",
-    "description": "The Senior Enterprise Applications Engineering team designs and manages the integrated SaaS ecosystem essential to Anduril’s growth."
+    "company": "Glean",
+    "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4764837005",
+    "description": "As a Sales Manager at Glean, you will be responsible for leading and managing a team of sales representatives to achieve and exceed sales targets."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Enterprise, Finance & AI Economy",
-    "company": "Anthropic",
-    "title": "IT General Controls Lead, Finance Technology",
-    "location": "San Francisco, CA; Seattle, WA",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008",
-    "description": "Finance Technology builds and runs the systems behind Anthropic's finance teams, both third-party applications and systems we build ourselves."
+    "company": "Rubrik",
+    "title": "Senior Manager, Renewal Finance",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8507498?gh_jid=8507498",
+    "description": "Our Renewal Finance team is an essential strategic partner to our Renewals and Sales leaders and to our executive team."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Enterprise, Finance & AI Economy",
-    "company": "Okta",
-    "title": "Vice President of Enterprise Sales, East",
-    "location": "Massachusetts Remote; New York, New York, United States; Washington, District of Columbia, United States",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7660357",
-    "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era."
+    "company": "Tailscale",
+    "title": "Billing Engineer",
+    "location": "Remote (Canada)",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005",
+    "description": "Billing engineer at Tailscale, building the systems that bill customers for the software that securely interconnects people and their devices, from hobbyists to multinational corporations."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "category": "Enterprise, Finance & AI Economy",
-    "company": "Snorkel AI",
-    "title": "Accounting Manager, General Ledger",
-    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
-    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6252970004?gh_jid=6252970004",
-    "description": "We are looking for an Accounting Manager to own our monthly close, run an efficient AP cycle, and build a close process that holds up under an external audit."
+    "company": "Cloudflare",
+    "title": "Senior Customer Engineer, Enterprise - Atlanta",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8506859?gh_jid=8506859",
+    "description": "The Customer Engineer (CE) is the core driver of our technical go-to-market strategy: a trusted technical advisor and primary architect of the customer journey."
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "category": "Personal Agents & Consumer AI",
+    "company": "Sierra",
+    "title": "Creative Director",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/Sierra/50a34a7f-75d7-4e65-97c5-081d42043f5f",
+    "description": "Creative director at Sierra, the customer-facing AI agents platform used by The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank, owning the craft and creative quality of that work."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Personal Agents & Consumer AI",
+    "company": "Rubrik",
+    "title": "Staff Program Manager, Quote-to-Invoice (Q2I)",
+    "location": "United states",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8386772?gh_jid=8386772",
+    "description": "Lead the most complex cross-functional Q2I and go-to-market programs end to end, with minimal direction. Understand the Q2I process, work with key decision makers, and set the plan, scope, schedule, resources and success measures."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Personal Agents & Consumer AI",
+    "company": "Cognition",
+    "title": "Regional Sales Director, Majors - Financial Services, Telecom, Media, Consumer & Industrials (France)",
+    "location": "France (Remote)",
+    "url": "https://jobs.ashbyhq.com/cognition/c999b25d-d8aa-41ef-8960-41bf4ebe3900",
+    "description": "We're looking for a Regional Sales Director to lead a team of Account Directors driving net-new and expansion revenue across our largest strategic accounts: top Fortune-ranked companies and large enterprises operating at global scale."
+  },
+  {
+    "date": "2026-12-23",
     "category": "Personal Agents & Consumer AI",
     "company": "Stripe",
-    "title": "Product Manager, Link - Consumer",
-    "location": "SF, SEA, NY, Remote-US",
-    "url": "https://stripe.com/jobs/search?gh_jid=7392697",
-    "description": "The Link team builds the premier consumer network for next-generation commerce, leveraging our base of 300M+ registered consumers to pioneer the future of Identity, Consumer Finance, and AI-driven transactions."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Personal Agents & Consumer AI",
-    "company": "Recursion",
-    "title": "Director, Biostatistics",
-    "location": "Salt Lake City, Utah",
-    "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8334455",
-    "description": "Director of Biostatistics providing statistical leadership and technical expertise to Recursion's clinical programs, leading the development and implementation of statistical methods."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Personal Agents & Consumer AI",
-    "company": "Glean",
-    "title": "Software Engineer, Native Mobile",
-    "location": "San Francisco Bay Area",
-    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746685005",
-    "description": "Glean is seeking a Senior Software Engineer, Mobile, to accelerate our development of fully native apps for iOS and Android."
-  },
-  {
-    "date": "2026-12-22",
-    "category": "Personal Agents & Consumer AI",
-    "company": "Ramp",
-    "title": "Lead Creative Producer, Product Launches",
-    "location": "New York, NY (HQ) (Remote)",
-    "url": "https://jobs.ashbyhq.com/ramp/4ab7e941-5a47-45d5-8d7f-976d7d75389a",
-    "description": "Ramp is building new products at an extraordinary pace. Making those products land takes more than a launch date."
+    "title": "Creative Engineer, Stripe Creative Lab",
+    "location": "New York, US, Canada, Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=8283782",
+    "description": "Brand Studio team works on a variety of brand-centric projects for Stripe, from our brand standards to campaigns, events, IRL experiences, packaging, digital products, and even printed publications."
   }
 ]

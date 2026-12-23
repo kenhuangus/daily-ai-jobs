@@ -32,11 +32,11 @@ if errorlevel 1 (
     exit /b 1
 )
 
-REM 2. Publish to GitHub Pages via git push (with retry on transient network errors)
+REM 2. Commit any new or updated files
 "%GIT_EXE%" add -A >> "%LOG_FILE%" 2>&1
 "%GIT_EXE%" diff --cached --quiet
 if errorlevel 1 (
-    "%GIT_EXE%" commit -m "Daily AI jobs board (%DATE%)" >> "%LOG_FILE%" 2>&1
+    "%GIT_EXE%" commit -m "Daily AI jobs board - %DATE%" >> "%LOG_FILE%" 2>&1
     if errorlevel 1 (
         echo ERROR: git commit failed >> "%LOG_FILE%"
         exit /b 1
@@ -45,17 +45,25 @@ if errorlevel 1 (
     echo No file changes to commit. >> "%LOG_FILE%"
 )
 
+REM 3. Publish to GitHub Pages via git push with retry (no parentheses inside echo!)
 set "PUSH_OK=0"
 for %%A in (1 2 3) do (
     if "!PUSH_OK!"=="0" (
-        echo Push attempt %%A/3 to GitHub Pages (origin/main)... >> "%LOG_FILE%"
+        echo Push attempt %%A/3 to GitHub Pages origin/main... >> "%LOG_FILE%"
         "%GIT_EXE%" pull --rebase --autostash origin main >> "%LOG_FILE%" 2>&1
-        "%GIT_EXE%" push origin main >> "%LOG_FILE%" 2>&1
-        if not errorlevel 1 (
-            set "PUSH_OK=1"
+        if errorlevel 1 (
+            echo WARNING: git pull --rebase failed on attempt %%A; aborting rebase if active... >> "%LOG_FILE%"
+            "%GIT_EXE%" rebase --abort >> "%LOG_FILE%" 2>&1
         ) else (
-            echo WARNING: push attempt %%A failed; retrying in 15s... >> "%LOG_FILE%"
-            timeout /t 15 /nobreak >nul
+            "%GIT_EXE%" push origin main >> "%LOG_FILE%" 2>&1
+            if not errorlevel 1 (
+                set "PUSH_OK=1"
+            ) else (
+                echo WARNING: push attempt %%A failed; retrying in 15s... >> "%LOG_FILE%"
+            )
+        )
+        if "!PUSH_OK!"=="0" (
+            if not "%%A"=="3" ping -n 16 127.0.0.1 >nul
         )
     )
 )

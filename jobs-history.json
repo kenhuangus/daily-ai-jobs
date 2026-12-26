@@ -1153,6 +1153,294 @@
       "title": "Creative Director - Campaigns",
       "location": "New York, NY (HQ) (Remote)",
       "url": "https://jobs.ashbyhq.com/ramp/6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Agentic AI Engineering",
+      "company": "Anduril",
+      "title": "Software Engineer, Agent Platform",
+      "location": "Washington, District of Columbia, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174717007?gh_jid=5174717007"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Agentic AI Engineering",
+      "company": "Anthropic",
+      "title": "Product Manager, GTM Agents",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Agentic AI Engineering",
+      "company": "OpenAI",
+      "title": "Software Engineer, API SDK",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Agentic AI Engineering",
+      "company": "Palantir",
+      "title": "Full Stack Software Engineer - Sovereign AI Platform",
+      "location": "London, United Kingdom",
+      "url": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Agentic AI Engineering",
+      "company": "Rubrik",
+      "title": "Staff AI Engineer, Enterprise Agentic Systems",
+      "location": "Palo Alto, CA",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Cybersecurity & AI Security",
+      "company": "Databricks",
+      "title": "Staff Security Engineer, Enterprise Security",
+      "location": "Remote - California; United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Cybersecurity & AI Security",
+      "company": "Okta",
+      "title": "Staff DevSecOps Engineer, Enterprise Technology",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Cybersecurity & AI Security",
+      "company": "Chainguard",
+      "title": "Red Team Manager",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4737502006"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Cybersecurity & AI Security",
+      "company": "Recursion",
+      "title": "Staff Engineer, Identity & Access Management (IAM)",
+      "location": "Remote Opportunity - United States; Salt Lake City, Utah",
+      "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8262864"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Cybersecurity & AI Security",
+      "company": "Cohere",
+      "title": "Product Security Engineer, North Security",
+      "location": "Toronto (Remote)",
+      "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Forward Deployed Engineering (FDE)",
+      "company": "Databricks",
+      "title": "Specialist Solutions Architect (Data Warehousing)",
+      "location": "Tokyo, Japan",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Forward Deployed Engineering (FDE)",
+      "company": "Stripe",
+      "title": "Solutions Architect  (China Market)",
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486944"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Forward Deployed Engineering (FDE)",
+      "company": "Vanta",
+      "title": "Senior Solutions Engineer, AI Security (EMEA)",
+      "location": "Dublin, Ireland",
+      "url": "https://jobs.ashbyhq.com/vanta/54f9eeea-6a2f-4998-bc6d-b33abd164307"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Forward Deployed Engineering (FDE)",
+      "company": "Palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "location": "Warsaw, Poland",
+      "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Forward Deployed Engineering (FDE)",
+      "company": "Cloudflare",
+      "title": "Senior Manager, Solutions Architecture",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8448412?gh_jid=8448412"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Foundation & Frontier Models",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Inference Infrastructure",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5411560008"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Foundation & Frontier Models",
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Enterprise Brain",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4744818005"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Foundation & Frontier Models",
+      "company": "Datadog",
+      "title": "Senior AI Research Engineer - LLM Training & Inference Infrastructure",
+      "location": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8364908/?gh_jid=8364908"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Foundation & Frontier Models",
+      "company": "Snorkel AI",
+      "title": "Research Scientist - Human-AI Systems",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6208895004?gh_jid=6208895004"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Foundation & Frontier Models",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Physical AI & Robotics",
+      "company": "Anduril",
+      "title": "Test Program Manager, Autonomous Airpower",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271601007?gh_jid=5271601007"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Physical AI & Robotics",
+      "company": "Agility Robotics",
+      "title": "Senior Staff Software Engineer, Perception Sensors",
+      "location": "Remote",
+      "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6236599004"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Physical AI & Robotics",
+      "company": "Apptronik",
+      "title": "Engineering Manager - Dexterous Manipulation",
+      "location": "Sunnyvale, CA",
+      "url": "https://boards.greenhouse.io/apptronik/jobs/6266166004?gh_jid=6266166004"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Physical AI & Robotics",
+      "company": "Figure AI",
+      "title": "Humanoid Robot Operator (Night Shift)",
+      "location": "San Jose, CA",
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4644962006"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "AI Science & Healthcare",
+      "company": "Isomorphic Labs",
+      "title": "Medical Director, Immunology, Cambridge, MA",
+      "location": "Cambridge, MA",
+      "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6285200004"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "AI Science & Healthcare",
+      "company": "Recursion",
+      "title": "Director, Translational Computational Biology",
+      "location": "New York, New York; Salt Lake City, Utah; Toronto, Ontario",
+      "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477840"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "AI Science & Healthcare",
+      "company": "Rigetti",
+      "title": "Lead Quality & Yield Engineer - Quantum IC Fabrication",
+      "location": "Fremont, CA",
+      "url": "https://jobs.lever.co/rigetti/51c8a100-3646-4a53-a64a-f3f4c38d7a34"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "AI Science & Healthcare",
+      "company": "Scale AI",
+      "title": "Medical Fellow - Human Frontier Collective",
+      "location": "Canada; United Kingdom; United States",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4591782005"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Enterprise, Finance & AI Economy",
+      "company": "Amazon / AWS",
+      "title": "Senior Cloud Operations Architect - EMEA, AWS Enterprise Support, Sweden",
+      "location": "SE, Stockholm",
+      "url": "https://www.amazon.jobs/en/jobs/10637287/senior-cloud-operations-architect-emea-aws-enterprise-support-sweden"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Enterprise, Finance & AI Economy",
+      "company": "Stripe",
+      "title": "Program Manager, Risk Ops Enablement",
+      "location": "US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=7214197"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Enterprise, Finance & AI Economy",
+      "company": "Glean",
+      "title": "Product Manager, Enterprise Intelligence",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4701913005"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Enterprise, Finance & AI Economy",
+      "company": "Scale AI",
+      "title": "Infrastructure Software Engineer, Enterprise GenAI",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Personal Agents & Consumer AI",
+      "company": "Amazon / AWS",
+      "title": "Senior Sales Leader, US Retail & Consumer Packaged Goods",
+      "location": "US, TX, Dallas",
+      "url": "https://www.amazon.jobs/en/jobs/10637117/senior-sales-leader-us-retail-consumer-packaged-goods"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Personal Agents & Consumer AI",
+      "company": "Cloudflare",
+      "title": "Systems Engineer - iOS",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8398448?gh_jid=8398448"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Personal Agents & Consumer AI",
+      "company": "Replit",
+      "title": "Administrative Assistant",
+      "location": "Foster City, CA (Remote)",
+      "url": "https://jobs.ashbyhq.com/replit/e3d91c87-8f27-46eb-8666-0d6c1564797a"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Personal Agents & Consumer AI",
+      "company": "Together AI",
+      "title": "Assistant Controller",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5300900007"
     }
   ]
 }
